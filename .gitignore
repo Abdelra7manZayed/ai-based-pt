@@ -1,0 +1,29 @@
+# Virtual environments & package managers
+.venv/
+venv/
+env/
+.uv/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated caches, model artifacts & local exports
+*.pkl
+saved_runs/
+*.log
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# IDEs & OS files
+.vscode/
+.idea/
+.cursor/
+.DS_Store
+Thumbs.db
